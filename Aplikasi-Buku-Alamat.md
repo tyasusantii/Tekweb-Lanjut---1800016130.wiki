@@ -16,6 +16,10 @@ APLIKASI BUKU ALAMAT
 
 ![image](https://user-images.githubusercontent.com/62322069/79295119-1bb91d00-7f02-11ea-8d5d-beacf19949b9.png)
 
+5. Setelah itu, hasil dari Which stylesheet format would you like to use?. Dan memilih CSS  maka seperti gambar berikut
+
+
+
 
 
 
