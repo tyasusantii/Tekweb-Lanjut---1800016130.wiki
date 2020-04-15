@@ -116,29 +116,29 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 42. Untuk mengecek status rest-api ketikkan http://localhost/rest-api/index.php/api/status , jika sudah terhubung maka akan ada output "ok"
 
-43. Langkah selanjutnya yaitu buka pada browser dengan alamat localhost/phpmyadmin untuk membuat database. dan buat database dengan nama database yaitu buku-alamat, lalau mebuat table dengan nama table alamat dengan kolom yang berisikan (id, nama, hp, email, alamat, kota, propinsi, dan kode pos)
+43. Langkah selanjutnya yaitu buka pada browser dengan alamat localhost/phpmyadmin untuk membuat database. dan buat database dengan nama database yaitu buku-alamat, lalu membuat table dengan nama table alamat dengan kolom yang berisikan (id, nama, hp, email, alamat, kota, propinsi, dan kode pos)
 
-44. Lalu ke bagial sql dan ketikkan INSERT INTO alamat (id, nama, hp, email, alamat, kota, propinsi,kodepos) VALUES (NULL, 'Hasanuddin', '0868393826', 'hasanudin@gmail.com', 'Jl. Kenangan No. 66 Umbulharjo', 'Yogyakarta', 'DIY','23456');
+44. Lalu, ke bagial sql dan ketikkan INSERT INTO alamat (id, nama, hp, email, alamat, kota, propinsi,kodepos) VALUES (NULL, 'Hasanuddin', '0868393826', 'hasanudin@gmail.com', 'Jl. Kenangan No. 66 Umbulharjo', 'Yogyakarta', 'DIY','23456');
 
 45. Setelah itu, buka file database.php di sublime dan pada atribut database isikan dengan buku_alamat
 
 46. Selanjutnya, ubah kode pada api.service.ts, app.component.ts, dan app.component.html, dengan kode yang berbeda
 
-47. Dan, menambahkan data baru. dimulai dengan sesuaikan kode pada api.service.ts, tambah- alamat.component.html dan tambah-alamat.component.ts
+47. Dan, menambahkan data baru dimulai dengan sesuaikan kode pada api.service.ts, tambah-alamat.component.html dan tambah-alamat.component.ts
 
-48. Lalu, buka app.module.ts dan tambahkan form.
+48. Lalu, buka app.module.ts dan tambahkan form
 
-49. Buka file app.component.ts dan sesuaikan kode untuk membuat data secara otomatis diperbarui ketika terdapat pembaharuan.
+49. Buka file app.component.ts dan sesuaikan kode untuk membuat data secara otomatis diperbarui ketika terdapat pembaharuan
 
-50. Kemudian, pada file app.component.html sesuaiakan trigger pada tombol yang membuka dialog detail, dan buka app.component.ts, detail-alamat.component.ts, dan detail-alamat.componenet.html untuk menyesuaikan kode.
+50. Kemudian, pada file app.component.html sesuaiakan trigger pada tombol yang membuka dialog detail, dan buka app.component.ts, detail-alamat.component.ts, dan detail-alamat.componenet.html untuk menyesuaikan kode
 
-51. Buka file app.component.html dan tambahkan parameter item pada edit alamat, dan item.id pada konfirmasi hapus.
+51. Buka file app.component.html dan tambahkan parameter item pada edit alamat, dan item.id pada konfirmasi hapus
 
-52. Selanjutnya adalah menyesuaikan kode pada app.component.ts dan tambah-alamat ccomponent.ts.
+52. Selanjutnya, adalah menyesuaikan kode pada app.component.ts dan tambah-alamat component.ts
 
-53. Setelah itu, membuat fungsi penghapusan data. yang pertama perlu memodifikasi kode pada app.component.ts.
+53. Setelah itu, membuat fungsi penghapusan data yang pertama perlu memodifikasi kode pada app.component.ts
 
--Dan berikut adalah hasil dari setiap coding:
+- Dan berikut adalah hasil dari setiap coding:
 
 APP.MODULE.TS
 
