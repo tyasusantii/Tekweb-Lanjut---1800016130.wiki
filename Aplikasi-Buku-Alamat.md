@@ -168,6 +168,10 @@ TAMBAH-ALAMAT.COMPONENT.HTML
 
 TAMBAH-ALAMAT.COMPONENT.TS
 
+![image](https://user-images.githubusercontent.com/62322069/79311825-2f777a00-7f28-11ea-8c38-2a3bbbb9ebfb.png)
+
+DETAIL-ALAMAT.COMPONENT.HTML
+
 
 
 
