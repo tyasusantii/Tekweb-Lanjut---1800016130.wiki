@@ -213,6 +213,17 @@ MENDISTRIBUSIKAN APLIKASI KE WEBSITE
 
 1. Pertama, ke cmd dan ketikkan peritan ng build --base-href ./
 
+![image](https://user-images.githubusercontent.com/62322069/79316344-651f6180-7f2e-11ea-8d03-b8bf661f727f.png)
+
+2. Selanjutnya, akan terbuat folder dist pada folder buku-alamat tadi
+
+3. Kemudian, Pindahkan isi folder tersebut pada folder htdocs pada Xampp, dan rename dengan buku-alamat
+
+4. Lalu, akses melalui browser dengan mengetikkan localhost/buku-alamat
+
+berikut adalah hasilnya :
+
+
 
 
 
