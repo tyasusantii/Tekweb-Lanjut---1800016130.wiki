@@ -160,6 +160,13 @@ APP.COMPONENT.TS
 
 APP.COMPONENT.CSS
 
+![image](https://user-images.githubusercontent.com/62322069/79311412-97799080-7f27-11ea-9a62-09861a5d03b7.png)
+
+TAMBAH-ALAMAT.COMPONENT.HTML
+
+
+
+
 
 
 
