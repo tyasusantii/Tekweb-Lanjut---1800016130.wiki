@@ -14,6 +14,7 @@ APLIKASI BUKU ALAMAT
 
 4. Lalu, akan muncul pertanyaan Which stylesheet format would you like to use?. Pilihlah CSS untuk membuat pengaturan style desain menggunakan CSS
 
+![image](https://user-images.githubusercontent.com/62322069/79295025-de548f80-7f01-11ea-8b09-0f74a4346241.png
 
 
 
