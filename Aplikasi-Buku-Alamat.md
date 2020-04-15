@@ -28,7 +28,10 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 6. Lalu, arahkan terminal ke folder yang telah dibuat tadi dengan perintah cd buku-alamat
 
-7. Dan, ketikkan perintah ng serve, dan tunggu hingga muncul "compiled successfully", setelah itu buka localhost: 4200 di browser
+![image](https://user-images.githubusercontent.com/62322069/79301984-24ffb500-7f15-11ea-94bb-972971b3f388.png)
+
+7. Dan, ketikkan perintah ng serve tunggu hingga muncul "compiled successfully"
+
 
 
 
