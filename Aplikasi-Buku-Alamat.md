@@ -154,6 +154,8 @@ APP.COMPONENT.HTML
 
 APP.COMPONENT.TS
 
+![image](https://user-images.githubusercontent.com/62322069/79311050-102c1d00-7f27-11ea-92ea-4638e7cbef9c.png)
+
 
 
 
