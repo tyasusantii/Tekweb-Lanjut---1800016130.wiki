@@ -188,9 +188,9 @@ API.SERVICE.TS
 
 ![image](https://user-images.githubusercontent.com/62322069/79312655-67cb8800-7f29-11ea-8729-4d80e984d16a.png)
 
-API.PHP
-
 DATABASE.PHP
+
+![image](https://user-images.githubusercontent.com/62322069/79343403-8c8b2400-7f58-11ea-8d6c-2b8c0f08e613.png)
 
 Berikut adalah Hasil Pengerjaan
 
