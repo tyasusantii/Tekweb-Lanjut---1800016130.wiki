@@ -38,6 +38,11 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 8. Setelah itu, buka localhost:4200 di browser
 
+![image](https://user-images.githubusercontent.com/62322069/79302185-d1da3200-7f15-11ea-80e5-6b4881e3cc4f.png)
+
+9. Selanjutnya, CTRL+C 
+
+
 
 
 
