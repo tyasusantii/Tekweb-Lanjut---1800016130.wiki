@@ -22,6 +22,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 5. Setelah itu, hasil dari Which stylesheet format would you like to use?. Dan memilih CSS  maka seperti gambar berikut
 
+![image](https://user-images.githubusercontent.com/62322069/79295268-7d798700-7f02-11ea-83d8-064dc652a7d2.png)
+
 
 
 
