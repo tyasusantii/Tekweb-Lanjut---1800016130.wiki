@@ -60,6 +60,9 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 14. Dan open file app.module.ts untuk Memasukkan modul komponen Material Desain kedalam modul
 
+![image](https://user-images.githubusercontent.com/62322069/79304572-d99cd500-7f1b-11ea-9848-f93590d11481.png)
+
+15. Buka file app.component.html untuk Memasukkan komponen desain pada file tersebut
 
 
 
