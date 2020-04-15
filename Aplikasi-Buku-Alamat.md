@@ -196,6 +196,8 @@ DATABASE.PHP
 
 Berikut adalah Hasil Pengerjaan
 
+![image](https://user-images.githubusercontent.com/62322069/79315478-32c13480-7f2d-11ea-9599-85a3f62bd692.png)
+
 
 
 
