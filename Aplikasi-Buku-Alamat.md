@@ -64,6 +64,85 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 15. Buka file app.component.html untuk Memasukkan komponen desain pada file tersebut
 
+16. Lalu, buka app.component.css untuk menambahkan css
+
+17. Setelah itu, ketikkan button pada app.module.ts untuk menambahkan komponen button
+
+18. Kemudian, buka app.component.html untuk menambahkan button didalam toolbar
+
+19. Selanjutnya, ke app.module.ts untuk menambahkan card, list, dan icon
+
+20. Dan, desain card di bagian app.component.html. dan masukan gambar di src/assets dan sesuaikan alamatnya, lalu tambahkan gambar dengan nama avatar.png
+
+21. Tambahkan lagi css pada bagian app.component.css
+
+22. Langkah selanjutnya yaitu membuat list menu dengan menambahkan kode pada app.module.ts dan pada app.module.html, dengan kode yang berbeda
+
+23. Kemudian, pada file app.module.ts tambahkan modul MatDialog, MatFormField, dan MatInput
+
+24. Setelah itu, kembali ke cmd untuk menambahkan komponent baru dengan perintah "ng generate" component tambah-alamat dan akan menambahkan komponen baru yang secara otomatis, maka secara otomatis akan menambahkan kode baru pada app.module.ts
+
+25. Tambahkan komponen pada atribut entryComponents yang ada pada app.modue.ts
+
+26. Setelah itu, buka file tambah-alamat.component.html dan membuat kode html
+
+27. Lalu buka app.componenet.ts untuk menambahkan kode untuk menampilkan dialog
+
+28. Dan, tambahkan perintah "click" pada app.component.html
+
+29. Kemudian, kembali ke cmd dan ketikkan perintah ng generate component detail-alamat
+
+30. Selanjutnya, buka file detail-alamat.component.html di sublime dan mengetikkan kode html
+
+31. Setelah itu, ke app.module.ts dan tambahkkan detailAlamatComponent pada entryComponenets
+
+32. Lalu, tambahkan tombol detail pada list menu yang ada di app.component.html
+
+33. Kembali ke cmd dan menegtikkan perintah ng g c dialog-konfirmasi
+
+34. Buka file app.module.ts dan pada entryComponent tambahkan atributDialogKonfirmasi, lalu import DialogKonfirmasiComponent pada app.component, dan tambahkan fungsi untuk menampilkan dialog
+
+35. Selanjutnya, tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html
+
+36. Dan pada dialog-konfirmasi.ts tambahkan fungsi konfirmasi()
+
+37. Langkah selanjutnya jalankan apache dan mysql pada xampp, lalu pindahkan file aplikasi yang telah di download pada folder htdocs yang di xampp dan jangan lupa untuk di ekstrak. lalu rename menjadi rest-api
+
+38. Pasang http pada app.module.ts
+
+39. Lalu, ke cmd dan ketikan perintah ng g service api
+
+40. Tuliskan kode dan fungsi pada api.service.ts
+
+41. Setelah itu tambahkan kode pada file app.component.ts
+
+42. Untuk mengecek status rest-api ketikkan sebagai berikut, jika sudah terhubung maka akan ada output ok
+
+43. Langkah selanjutnya yaitu buka pada browser dengan alamat localhost/phpmyadmin untuk membuat database. dan buat database dengan nama database yaitu buku-alamat, lalau mebuat table dengan nama table alamat dengan kolom yang berisikan (id, nama, hp, email, alamat, kota, propinsi, dan kode pos)
+
+44. Lalu ke bagial sql dan ketikkan INSERT INTO alamat (id, nama, hp, email, alamat, kota, propinsi,kodepos) VALUES (NULL, 'Hasanuddin', '0868393826', 'hasanudin@gmail.com', 'Jl. Kenangan No. 66 Umbulharjo', 'Yogyakarta', 'DIY','23456');
+
+45. Setelah itu, buka file database.php di sublime dan pada atribut database isikan dengan buku_alamat
+
+46. Selanjutnya, ubah kode pada api.service.ts, app.component.ts, dan app.component.html, dengan kode yang berbeda
+
+47. Dan, menambahkan data baru. dimulai dengan sesuaikan kode pada api.service.ts, tambah- alamat.component.html dan tambah-alamat.component.ts
+
+48. Lalu, buka app.module.ts dan tambahkan form.
+
+49. Buka file app.component.ts dan sesuaikan kode untuk membuat data secara otomatis diperbarui ketika terdapat pembaharuan.
+
+50. Kemudian, pada file app.component.html sesuaiakan trigger pada tombol yang membuka dialog detail, dan buka app.component.ts, detail-alamat.component.ts, dan detail-alamat.componenet.html untuk menyesuaikan kode.
+
+51. Buka file app.component.html dan tambahkan parameter item pada edit alamat, dan item.id pada konfirmasi hapus.
+
+52. Selanjutnya adalah menyesuaikan kode pada app.component.ts dan tambah-alamat ccomponent.ts.
+
+53. Setelah itu, membuat fungsi penghapusan data. yang pertama perlu memodifikasi kode pada app.component.ts.
+
+-Dan berikut adalah hasil dari setiap coding:
+
+APP.MODULE.TS
 
 
 
