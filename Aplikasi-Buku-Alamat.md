@@ -56,6 +56,9 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 13. Buka aplikasi sublime
 
+![image](https://user-images.githubusercontent.com/62322069/79304453-95a9d000-7f1b-11ea-907a-94539087c7e7.png)
+
+14. Dan open file app.module.ts untuk Memasukkan modul komponen Material Desain kedalam modul
 
 
 
