@@ -51,6 +51,7 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 12. Setelah itu, pilih indigo/pink dan enter
 
+![image](https://user-images.githubusercontent.com/62322069/79303402-056a8b80-7f19-11ea-9a4c-8bc3815a8897.png)
 
 
 
