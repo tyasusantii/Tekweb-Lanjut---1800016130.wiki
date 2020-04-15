@@ -200,6 +200,8 @@ Berikut adalah Hasil Pengerjaan
 
 ![image](https://user-images.githubusercontent.com/62322069/79315602-5dab8880-7f2d-11ea-9e49-abf4b2d67b6a.png)
 
+![image](https://user-images.githubusercontent.com/62322069/79315693-83d12880-7f2d-11ea-88ce-66cdeec03892.png)
+
 
 
 
