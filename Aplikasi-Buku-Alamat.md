@@ -146,6 +146,10 @@ APP.MODULE.TS
 
 ![image](https://user-images.githubusercontent.com/62322069/79309708-f093f500-7f24-11ea-89fe-85b5ed309a3b.png)
 
+![image](https://user-images.githubusercontent.com/62322069/79310021-73b54b00-7f25-11ea-843d-54a182249e0d.png)
+
+APP.COMPONENT.HTML
+
 
 
 
