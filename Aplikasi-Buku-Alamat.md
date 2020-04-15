@@ -204,6 +204,8 @@ Berikut adalah Hasil Pengerjaan
 
 ![image](https://user-images.githubusercontent.com/62322069/79315784-a6634180-7f2d-11ea-93e7-2bcf76121384.png)
 
+![image](https://user-images.githubusercontent.com/62322069/79315887-d01c6880-7f2d-11ea-85c2-bcf187d0599a.png)
+
 
 
 
