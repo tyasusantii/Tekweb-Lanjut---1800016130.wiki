@@ -36,11 +36,17 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 ![image](https://user-images.githubusercontent.com/62322069/79302100-8a53a600-7f15-11ea-8300-25922c8f68ab.png)
 
-8. Setelah itu, buka localhost:4200 di browser
+8. Tanda proses ini berhasil adalah munculnya informasi "Compiled successfully". Setelah itu, buka browser dan arahkan ke alamat localhost:4200. Artinya sistem Angular membuat server portable yang dapat diakses pada alamat domain localhost dengan port 4200
 
 ![image](https://user-images.githubusercontent.com/62322069/79302185-d1da3200-7f15-11ea-80e5-6b4881e3cc4f.png)
 
-9. Selanjutnya, CTRL+C 
+9. Selanjutnya, pastikan terminal sudah mengarah pada folder project Angular yang sebelumnya sudah dibuat. Jika server sebelumnya masih berjalan, tekan Ctrl+C untuk menghentikan server Angular yang berjalan
+
+![image](https://user-images.githubusercontent.com/62322069/79302617-15816b80-7f17-11ea-8641-ef8aa5b6f044.png)
+
+10. Lalu, ketik ng @angular/material di cmd seperti gambar berikut
+
+
 
 
 
