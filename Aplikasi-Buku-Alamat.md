@@ -150,6 +150,13 @@ APP.MODULE.TS
 
 APP.COMPONENT.HTML
 
+![image](https://user-images.githubusercontent.com/62322069/79310157-a95a3400-7f25-11ea-92e6-49604cbb7abc.png)
+
+APP.COMPONENT.TS
+
+
+
+
 
 
 
