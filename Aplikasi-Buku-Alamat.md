@@ -24,6 +24,11 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 ![image](https://user-images.githubusercontent.com/62322069/79295268-7d798700-7f02-11ea-83d8-064dc652a7d2.png)
 
+![image](https://user-images.githubusercontent.com/62322069/79301778-a276f580-7f14-11ea-9199-0ba58039296f.png)
+
+6. Lalu, arahkan terminal ke folder yang telah dibuat tadi dengan perintah cd buku-alamat
+
+7. Dan, ketikkan perintah ng serve, dan tunggu hingga muncul "compiled successfully", setelah itu buka localhost: 4200 di browser
 
 
 
