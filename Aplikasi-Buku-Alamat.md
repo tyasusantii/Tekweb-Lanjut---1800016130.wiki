@@ -58,9 +58,9 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 ![image](https://user-images.githubusercontent.com/62322069/79304453-95a9d000-7f1b-11ea-907a-94539087c7e7.png)
 
-14. Dan open file app.module.ts untuk Memasukkan modul komponen Material Desain kedalam modul
+14. Dan open file app.module.ts untuk memasukkan modul komponen Material Desain kedalam modul
 
-15. Buka file app.component.html untuk Memasukkan komponen desain pada file tersebut
+15. Buka file app.component.html untuk memasukkan komponen desain pada file tersebut
 
 16. Lalu, buka app.component.css untuk menambahkan css
 
@@ -70,7 +70,7 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 19. Selanjutnya, ke app.module.ts untuk menambahkan card, list, dan icon
 
-20. Dan, desain card di bagian app.component.html. dan masukan gambar di src/assets dan sesuaikan alamatnya, lalu tambahkan gambar dengan nama avatar.png
+20. Lalu, desain card di bagian app.component.html dan masukkan gambar di src/assets jangan lupa sesuaikan alamatnya, dan tambahkan gambar dengan nama avatar.png
 
 21. Tambahkan lagi css pada bagian app.component.css
 
@@ -96,7 +96,7 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 32. Lalu, tambahkan tombol detail pada list menu yang ada di app.component.html
 
-33. Kembali ke cmd dan menegtikkan perintah ng g c dialog-konfirmasi
+33. Kembali ke cmd dan mengetikkan perintah "ng g c dialog-konfirmasi"
 
 34. Buka file app.module.ts dan pada entryComponent tambahkan atributDialogKonfirmasi, lalu import DialogKonfirmasiComponent pada app.component, dan tambahkan fungsi untuk menampilkan dialog
 
@@ -104,7 +104,7 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 36. Dan pada dialog-konfirmasi.ts tambahkan fungsi konfirmasi()
 
-37. Langkah selanjutnya jalankan apache dan mysql pada xampp, lalu pindahkan file aplikasi yang telah di download pada folder htdocs yang di xampp dan jangan lupa untuk di ekstrak. lalu rename menjadi rest-api
+37. Langkah selanjutnya jalankan apache dan mysql pada xampp, lalu pindahkan file aplikasi yang telah di download pada folder htdocs yang di xampp dan jangan lupa untuk di ekstrak kemudian rename menjadi rest-api
 
 38. Pasang http pada app.module.ts
 
@@ -116,9 +116,9 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 42. Untuk mengecek status rest-api ketikkan http://localhost/rest-api/index.php/api/status , jika sudah terhubung maka akan ada output "ok"
 
-43. Langkah selanjutnya yaitu buka pada browser dengan alamat localhost/phpmyadmin untuk membuat database. dan buat database dengan nama database yaitu buku-alamat, lalu membuat table dengan nama table alamat dengan kolom yang berisikan (id, nama, hp, email, alamat, kota, propinsi, dan kode pos)
+43. Langkah selanjutnya yaitu buka pada browser dengan mengetik alamat localhost/phpmyadmin untuk membuat database dengan nama buku-alamat, lalu membuat table dengan nama table alamat dengan kolom yang berisikan (id, nama, hp, email, alamat, kota, propinsi, dan kode pos)
 
-44. Lalu, ke bagial sql dan ketikkan INSERT INTO alamat (id, nama, hp, email, alamat, kota, propinsi,kodepos) VALUES (NULL, 'Hasanuddin', '0868393826', 'hasanudin@gmail.com', 'Jl. Kenangan No. 66 Umbulharjo', 'Yogyakarta', 'DIY','23456');
+44. Lalu, ke bagian sql dan ketikkan INSERT INTO alamat (id, nama, hp, email, alamat, kota, propinsi,kodepos) VALUES (NULL, 'Hasanuddin', '0868393826', 'hasanudin@gmail.com', 'Jl. Kenangan No. 66 Umbulharjo', 'Yogyakarta', 'DIY','23456');
 
 45. Setelah itu, buka file database.php di sublime dan pada atribut database isikan dengan buku_alamat
 
