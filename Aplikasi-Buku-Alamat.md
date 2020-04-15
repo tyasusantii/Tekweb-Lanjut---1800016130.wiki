@@ -10,6 +10,11 @@ APLIKASI BUKU ALAMAT
 
 3. Kemudian, perintah ng new buku-alamat tersebut akan menghasilkan output Would you like to add Angular routing? (y/N). Maka ketik y untuk membuat Angular Routing yang berfungsi untuk mengatur navigasi halaman
 
+![image](https://user-images.githubusercontent.com/62322069/79294401-4c985280-7f00-11ea-806a-9a58abf3aacc.png)
+
+4. Lalu, akan muncul pertanyaan Which stylesheet format would you like to use?. Pilihlah CSS untuk membuat pengaturan style desain menggunakan CSS
+
+
 
 
 
