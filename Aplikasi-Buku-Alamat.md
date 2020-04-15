@@ -1,14 +1,18 @@
+TIA SUSANTI 1800016130 / TEKWEB LANJUT C / KELAS PRAKTIKUM TEKWEB LANJUT C
 
-APLIKASI BUKU ALAMAT
-1. Pertama, klik Windows dengan CTRL+R dan akan muncul Open cmd klik OK
+Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
+
+1. Langkah pertama kita harus memastikan sudah menginstal Angular pada node js
+
+2. Kemudian, klik Windows dengan CTRL+R dan akan muncul Open cmd klik OK
 
 ![image](https://user-images.githubusercontent.com/62322069/79251217-103a0780-7eaa-11ea-9721-7a8da945f957.png)
 
-2. Selanjutnya, ketik perintah ng new buku-alamat untuk menghasilkan folder baru bernama buku-alamat
+3. Selanjutnya, ketik perintah ng new buku-alamat untuk menghasilkan folder baru bernama buku-alamat
 
 ![image](https://user-images.githubusercontent.com/62322069/79251954-167cb380-7eab-11ea-992c-4f01bafb607f.png)
 
-3. Kemudian, perintah ng new buku-alamat tersebut akan menghasilkan output Would you like to add Angular routing? (y/N). Maka ketik y untuk membuat Angular Routing yang berfungsi untuk mengatur navigasi halaman
+4. Lalu, perintah ng new buku-alamat tersebut akan menghasilkan output Would you like to add Angular routing? (y/N). Maka ketik y untuk membuat Angular Routing yang berfungsi untuk mengatur navigasi halaman
 
 ![image](https://user-images.githubusercontent.com/62322069/79294401-4c985280-7f00-11ea-806a-9a58abf3aacc.png)
 
@@ -17,6 +21,8 @@ APLIKASI BUKU ALAMAT
 ![image](https://user-images.githubusercontent.com/62322069/79295119-1bb91d00-7f02-11ea-8d5d-beacf19949b9.png)
 
 5. Setelah itu, hasil dari Which stylesheet format would you like to use?. Dan memilih CSS  maka seperti gambar berikut
+
+
 
 
 
