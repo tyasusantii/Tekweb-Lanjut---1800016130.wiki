@@ -32,6 +32,13 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 7. Dan, ketikkan perintah ng serve tunggu hingga muncul "compiled successfully"
 
+![image](https://user-images.githubusercontent.com/62322069/79302080-7d36b700-7f15-11ea-9bcf-2f5605ba3fc3.png)
+
+![image](https://user-images.githubusercontent.com/62322069/79302100-8a53a600-7f15-11ea-8300-25922c8f68ab.png)
+
+8. Setelah itu, buka localhost:4200 di browser
+
+
 
 
 
