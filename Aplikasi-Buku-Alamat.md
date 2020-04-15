@@ -223,6 +223,7 @@ MENDISTRIBUSIKAN APLIKASI KE WEBSITE
 
 berikut adalah hasilnya :
 
+![image](https://user-images.githubusercontent.com/62322069/79316664-d3fcba80-7f2e-11ea-9ceb-d2240f732db8.png)
 
 
 
