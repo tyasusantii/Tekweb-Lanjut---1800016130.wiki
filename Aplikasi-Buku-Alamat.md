@@ -188,6 +188,10 @@ DIALOG-KONFIRMASI.COMPONENT.TS
 
 API.SERVICE.TS
 
+![image](https://user-images.githubusercontent.com/62322069/79312655-67cb8800-7f29-11ea-8729-4d80e984d16a.png)
+
+API.PHP
+
 
 
 
