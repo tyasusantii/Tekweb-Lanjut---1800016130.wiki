@@ -35,6 +35,7 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 ![image](https://user-images.githubusercontent.com/62322069/79302080-7d36b700-7f15-11ea-9bcf-2f5605ba3fc3.png)
 
 8. Tanda proses ini berhasil adalah munculnya informasi "Compiled successfully"
+
 ![image](https://user-images.githubusercontent.com/62322069/79302100-8a53a600-7f15-11ea-8300-25922c8f68ab.png)
 
 9. Setelah itu, buka browser dan arahkan ke alamat localhost:4200. Artinya sistem Angular membuat server portable yang dapat diakses pada alamat domain localhost dengan port 4200
@@ -52,6 +53,9 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 12. Setelah itu, pilih indigo/pink dan enter
 
 ![image](https://user-images.githubusercontent.com/62322069/79303402-056a8b80-7f19-11ea-9a4c-8bc3815a8897.png)
+
+13. Buka aplikasi sublime
+
 
 
 
