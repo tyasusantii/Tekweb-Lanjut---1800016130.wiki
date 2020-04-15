@@ -144,6 +144,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 APP.MODULE.TS
 
+![image](https://user-images.githubusercontent.com/62322069/79309708-f093f500-7f24-11ea-89fe-85b5ed309a3b.png)
+
 
 
 
