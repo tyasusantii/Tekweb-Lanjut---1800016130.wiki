@@ -90,7 +90,7 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 ![image](https://user-images.githubusercontent.com/62322069/79410586-0e1b9a00-7fcb-11ea-847f-4fb1fd21be65.png)
 
-22. Langkah selanjutnya yaitu membuat list menu dengan menambahkan kode pada app.module.ts dan pada app.module.html, dengan kode yang berbeda
+22. Langkah selanjutnya yaitu membuat list menu dengan menambahkan kode pada app.module.ts dan pada app.component.html, dengan kode yang berbeda
 
 ![image](https://user-images.githubusercontent.com/62322069/79410667-44f1b000-7fcb-11ea-9dc1-c3c1bfdc056c.png)
 
