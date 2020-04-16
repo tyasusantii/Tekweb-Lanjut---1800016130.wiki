@@ -84,6 +84,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 20. Lalu, desain card di bagian app.component.html dan masukkan gambar di src/assets jangan lupa sesuaikan alamatnya, dan tambahkan gambar dengan nama avatar.png
 
+![image](https://user-images.githubusercontent.com/62322069/79410464-b2511100-7fca-11ea-91f7-7eed8e0905b0.png)
+
 21. Tambahkan lagi css pada bagian app.component.css
 
 22. Langkah selanjutnya yaitu membuat list menu dengan menambahkan kode pada app.module.ts dan pada app.module.html, dengan kode yang berbeda
