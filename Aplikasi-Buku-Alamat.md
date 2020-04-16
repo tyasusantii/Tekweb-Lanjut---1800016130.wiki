@@ -80,6 +80,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 19. Selanjutnya, ke app.module.ts untuk menambahkan card, list, dan icon
 
+![image](https://user-images.githubusercontent.com/62322069/79410386-75851a00-7fca-11ea-8b08-a72f49781334.png)
+
 20. Lalu, desain card di bagian app.component.html dan masukkan gambar di src/assets jangan lupa sesuaikan alamatnya, dan tambahkan gambar dengan nama avatar.png
 
 21. Tambahkan lagi css pada bagian app.component.css
