@@ -114,6 +114,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 28. Dan, tambahkan perintah "click" pada app.component.html
 
+![image](https://user-images.githubusercontent.com/62322069/79411827-0e696480-7fce-11ea-9da9-5c016a528098.png)
+
 29. Kemudian, kembali ke cmd dan ketikkan perintah ng generate component detail-alamat
 
 30. Selanjutnya, buka file detail-alamat.component.html di sublime dan mengetikkan kode html
