@@ -118,6 +118,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 ![image](https://user-images.githubusercontent.com/62322069/79409012-fb9f6180-7fc6-11ea-88da-6e853b3156c6.png)
 
+![image](https://user-images.githubusercontent.com/62322069/79409238-9ef07680-7fc7-11ea-8e9a-5ff1f084a45d.png)
+
 41. Setelah itu tambahkan kode pada file app.component.ts
 
 42. Untuk mengecek status rest-api ketikkan http://localhost/rest-api/index.php/api/status , jika sudah terhubung maka akan ada output "ok"
