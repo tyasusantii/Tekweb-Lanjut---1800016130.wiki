@@ -76,6 +76,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 18. Kemudian, buka app.component.html untuk menambahkan button didalam toolbar
 
+![image](https://user-images.githubusercontent.com/62322069/79410329-41a9f480-7fca-11ea-9b85-2cccc07f7a7c.png)
+
 19. Selanjutnya, ke app.module.ts untuk menambahkan card, list, dan icon
 
 20. Lalu, desain card di bagian app.component.html dan masukkan gambar di src/assets jangan lupa sesuaikan alamatnya, dan tambahkan gambar dengan nama avatar.png
