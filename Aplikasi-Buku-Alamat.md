@@ -106,6 +106,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 37. Langkah selanjutnya jalankan apache dan mysql pada xampp, lalu pindahkan file aplikasi yang telah di download pada folder htdocs yang di xampp dan jangan lupa untuk di ekstrak kemudian rename menjadi rest-api
 
+![image](https://user-images.githubusercontent.com/62322069/79407833-23d99100-7fc4-11ea-8a5f-686350f864ea.png)
+
 38. Pasang http pada app.module.ts
 
 39. Lalu, ke cmd dan ketikan perintah ng g service api
