@@ -124,6 +124,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 31. Setelah itu, ke app.module.ts dan tambahkkan detailAlamatComponent pada entryComponenets
 
+![image](https://user-images.githubusercontent.com/62322069/79412024-9fd8d680-7fce-11ea-8103-fc414c382b10.png)
+
 32. Lalu, tambahkan tombol detail pada list menu yang ada di app.component.html
 
 33. Kembali ke cmd dan mengetikkan perintah "ng g c dialog-konfirmasi"
