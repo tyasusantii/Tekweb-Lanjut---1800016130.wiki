@@ -186,6 +186,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 48. Lalu, buka app.module.ts dan tambahkan form
 
+![image](https://user-images.githubusercontent.com/62322069/79413174-6ce41200-7fd1-11ea-93ad-ee6124f81d1d.png)
+
 49. Buka file app.component.ts dan sesuaikan kode untuk membuat data secara otomatis diperbarui ketika terdapat pembaharuan
 
 50. Kemudian, pada file app.component.html sesuaiakan trigger pada tombol yang membuka dialog detail, dan buka app.component.ts, detail-alamat.component.ts, dan detail-alamat.componenet.html untuk menyesuaikan kode
