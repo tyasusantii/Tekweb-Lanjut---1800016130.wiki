@@ -112,6 +112,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 39. Lalu, ke cmd dan ketikan perintah ng g service api
 
+![image](https://user-images.githubusercontent.com/62322069/79408005-82067400-7fc4-11ea-8d9e-caaa077d9fc4.png)
+
 40. Tuliskan kode dan fungsi pada api.service.ts
 
 41. Setelah itu tambahkan kode pada file app.component.ts
