@@ -64,6 +64,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 15. Buka file app.component.html untuk memasukkan komponen desain pada file tersebut
 
+![image](https://user-images.githubusercontent.com/62322069/79410081-a9ac0b00-7fc9-11ea-9604-63f8dfc3f5f4.png)
+
 16. Lalu, buka app.component.css untuk menambahkan css
 
 17. Setelah itu, ketikkan button pada app.module.ts untuk menambahkan komponen button
