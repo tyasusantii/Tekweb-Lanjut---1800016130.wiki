@@ -88,6 +88,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 21. Tambahkan lagi css pada bagian app.component.css
 
+![image](https://user-images.githubusercontent.com/62322069/79410586-0e1b9a00-7fcb-11ea-847f-4fb1fd21be65.png)
+
 22. Langkah selanjutnya yaitu membuat list menu dengan menambahkan kode pada app.module.ts dan pada app.module.html, dengan kode yang berbeda
 
 23. Kemudian, pada file app.module.ts tambahkan modul MatDialog, MatFormField, dan MatInput
