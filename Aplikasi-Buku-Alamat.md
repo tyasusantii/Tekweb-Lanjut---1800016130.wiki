@@ -190,6 +190,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 49. Buka file app.component.ts dan sesuaikan kode untuk membuat data secara otomatis diperbarui ketika terdapat pembaharuan
 
+![image](https://user-images.githubusercontent.com/62322069/79413275-acaaf980-7fd1-11ea-8a9b-062862a4c949.png)
+
 50. Kemudian, pada file app.component.html sesuaiakan trigger pada tombol yang membuka dialog detail, dan buka app.component.ts, detail-alamat.component.ts, dan detail-alamat.componenet.html untuk menyesuaikan kode
 
 51. Buka file app.component.html dan tambahkan parameter item pada edit alamat, dan item.id pada konfirmasi hapus
