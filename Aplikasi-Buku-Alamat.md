@@ -92,6 +92,10 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 22. Langkah selanjutnya yaitu membuat list menu dengan menambahkan kode pada app.module.ts dan pada app.module.html, dengan kode yang berbeda
 
+![image](https://user-images.githubusercontent.com/62322069/79410667-44f1b000-7fcb-11ea-9dc1-c3c1bfdc056c.png)
+
+![image](https://user-images.githubusercontent.com/62322069/79410699-55a22600-7fcb-11ea-9926-f38cd525e026.png)
+
 23. Kemudian, pada file app.module.ts tambahkan modul MatDialog, MatFormField, dan MatInput
 
 24. Setelah itu, kembali ke cmd untuk menambahkan komponent baru dengan perintah "ng generate" component tambah-alamat dan akan menambahkan komponen baru yang secara otomatis, maka secara otomatis akan menambahkan kode baru pada app.module.ts
