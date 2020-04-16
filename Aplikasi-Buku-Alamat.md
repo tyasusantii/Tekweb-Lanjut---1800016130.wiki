@@ -72,6 +72,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 17. Setelah itu, ketikkan button pada app.module.ts untuk menambahkan komponen button
 
+![image](https://user-images.githubusercontent.com/62322069/79410257-12938300-7fca-11ea-9464-28e30882048e.png)
+
 18. Kemudian, buka app.component.html untuk menambahkan button didalam toolbar
 
 19. Selanjutnya, ke app.module.ts untuk menambahkan card, list, dan icon
