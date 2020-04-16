@@ -110,6 +110,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 27. Lalu buka app.componenet.ts untuk menambahkan kode untuk menampilkan dialog
 
+![image](https://user-images.githubusercontent.com/62322069/79411726-cd715000-7fcd-11ea-931a-3b0735a3c969.png)
+
 28. Dan, tambahkan perintah "click" pada app.component.html
 
 29. Kemudian, kembali ke cmd dan ketikkan perintah ng generate component detail-alamat
