@@ -134,6 +134,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 34. Buka file app.module.ts dan pada entryComponent tambahkan atributDialogKonfirmasi, lalu import DialogKonfirmasiComponent pada app.component, dan tambahkan fungsi untuk menampilkan dialog
 
+![image](https://user-images.githubusercontent.com/62322069/79412308-576de880-7fcf-11ea-843a-1806fd897c6f.png)
+
 35. Selanjutnya, tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html
 
 36. Dan pada dialog-konfirmasi.ts tambahkan fungsi konfirmasi()
