@@ -106,6 +106,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 26. Setelah itu, buka file tambah-alamat.component.html dan membuat kode html
 
+![image](https://user-images.githubusercontent.com/62322069/79411621-77041180-7fcd-11ea-8715-6585aa28447d.png)
+
 27. Lalu buka app.componenet.ts untuk menambahkan kode untuk menampilkan dialog
 
 28. Dan, tambahkan perintah "click" pada app.component.html
