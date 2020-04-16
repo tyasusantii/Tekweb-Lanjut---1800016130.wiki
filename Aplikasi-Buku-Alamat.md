@@ -128,6 +128,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 32. Lalu, tambahkan tombol detail pada list menu yang ada di app.component.html
 
+![image](https://user-images.githubusercontent.com/62322069/79412121-e7f7f900-7fce-11ea-8be6-265845ceaf60.png)
+
 33. Kembali ke cmd dan mengetikkan perintah "ng g c dialog-konfirmasi"
 
 34. Buka file app.module.ts dan pada entryComponent tambahkan atributDialogKonfirmasi, lalu import DialogKonfirmasiComponent pada app.component, dan tambahkan fungsi untuk menampilkan dialog
