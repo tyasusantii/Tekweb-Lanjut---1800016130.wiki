@@ -174,6 +174,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 44. Lalu, ke bagian sql dan ketikkan INSERT INTO alamat (id, nama, hp, email, alamat, kota, propinsi,kodepos) VALUES (NULL, 'Hasanuddin', '0868393826', 'hasanudin@gmail.com', 'Jl. Kenangan No. 66 Umbulharjo', 'Yogyakarta', 'DIY','23456');
 
+![image](https://user-images.githubusercontent.com/62322069/79412926-cdbf1a80-7fd0-11ea-91a1-6f052a907423.png)
+
 45. Setelah itu, buka file database.php di sublime dan pada atribut database isikan dengan buku_alamat
 
 46. Selanjutnya, ubah kode pada api.service.ts, app.component.ts, dan app.component.html, dengan kode yang berbeda
