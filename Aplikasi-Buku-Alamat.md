@@ -120,7 +120,7 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 30. Selanjutnya, buka file detail-alamat.component.html di sublime dan mengetikkan kode html
 
-![image](https://user-images.githubusercontent.com/62322069/79411922-58524a80-7fce-11ea-8669-9ce7d792f4a0.png)
+![image](https://user-images.githubusercontent.com/62322069/79413736-f516e700-7fd2-11ea-919b-5199030767b1.png)
 
 31. Setelah itu, ke app.module.ts dan tambahkkan detailAlamatComponent pada entryComponenets
 
