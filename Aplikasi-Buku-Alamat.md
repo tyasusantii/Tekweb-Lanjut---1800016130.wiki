@@ -202,6 +202,10 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 53. Setelah itu, membuat fungsi penghapusan data yang pertama perlu memodifikasi kode pada app.component.ts
 
+![image](https://user-images.githubusercontent.com/62322069/79413594-8f2a5f80-7fd2-11ea-9f56-66a4baf982cd.png)
+
+![image](https://user-images.githubusercontent.com/62322069/79413608-9a7d8b00-7fd2-11ea-8ef5-d8c5d0e19094.png)
+
 - Dan berikut adalah hasil dari setiap coding:
 
 APP.MODULE.TS
