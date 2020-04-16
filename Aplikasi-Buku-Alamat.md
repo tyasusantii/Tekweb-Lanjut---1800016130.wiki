@@ -68,6 +68,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 16. Lalu, buka app.component.css untuk menambahkan css
 
+![image](https://user-images.githubusercontent.com/62322069/79410180-e5df6b80-7fc9-11ea-97bc-06099370de09.png)
+
 17. Setelah itu, ketikkan button pada app.module.ts untuk menambahkan komponen button
 
 18. Kemudian, buka app.component.html untuk menambahkan button didalam toolbar
