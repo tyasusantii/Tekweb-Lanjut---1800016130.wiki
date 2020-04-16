@@ -178,6 +178,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 45. Setelah itu, buka file database.php di sublime dan pada atribut database isikan dengan buku_alamat
 
+![image](https://user-images.githubusercontent.com/62322069/79413060-255d8600-7fd1-11ea-883f-0691c28f5667.png)
+
 46. Selanjutnya, ubah kode pada api.service.ts, app.component.ts, dan app.component.html, dengan kode yang berbeda
 
 47. Dan, menambahkan data baru dimulai dengan sesuaikan kode pada api.service.ts, tambah-alamat.component.html dan tambah-alamat.component.ts
