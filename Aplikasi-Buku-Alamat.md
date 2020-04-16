@@ -170,6 +170,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 43. Langkah selanjutnya yaitu buka pada browser dengan mengetik alamat localhost/phpmyadmin untuk membuat database dengan nama buku-alamat, lalu membuat table dengan nama table alamat dengan kolom yang berisikan (id, nama, hp, email, alamat, kota, propinsi, dan kode pos)
 
+![image](https://user-images.githubusercontent.com/62322069/79412767-7de05380-7fd0-11ea-9442-e847793407d3.png)
+
 44. Lalu, ke bagian sql dan ketikkan INSERT INTO alamat (id, nama, hp, email, alamat, kota, propinsi,kodepos) VALUES (NULL, 'Hasanuddin', '0868393826', 'hasanudin@gmail.com', 'Jl. Kenangan No. 66 Umbulharjo', 'Yogyakarta', 'DIY','23456');
 
 45. Setelah itu, buka file database.php di sublime dan pada atribut database isikan dengan buku_alamat
