@@ -122,6 +122,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 41. Setelah itu tambahkan kode pada file app.component.ts
 
+![image](https://user-images.githubusercontent.com/62322069/79409403-16260a80-7fc8-11ea-9473-bd483d1daa4d.png)
+
 42. Untuk mengecek status rest-api ketikkan http://localhost/rest-api/index.php/api/status , jika sudah terhubung maka akan ada output "ok"
 
 43. Langkah selanjutnya yaitu buka pada browser dengan mengetik alamat localhost/phpmyadmin untuk membuat database dengan nama buku-alamat, lalu membuat table dengan nama table alamat dengan kolom yang berisikan (id, nama, hp, email, alamat, kota, propinsi, dan kode pos)
