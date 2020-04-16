@@ -196,6 +196,8 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 51. Buka file app.component.html dan tambahkan parameter item pada edit alamat, dan item.id pada konfirmasi hapus
 
+![image](https://user-images.githubusercontent.com/62322069/79413468-31961300-7fd2-11ea-8dad-e88974a2610e.png)
+
 52. Selanjutnya, adalah menyesuaikan kode pada app.component.ts dan tambah-alamat component.ts
 
 53. Setelah itu, membuat fungsi penghapusan data yang pertama perlu memodifikasi kode pada app.component.ts
