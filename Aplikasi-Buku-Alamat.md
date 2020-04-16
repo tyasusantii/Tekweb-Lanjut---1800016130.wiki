@@ -98,9 +98,11 @@ Langkah-langkah pengerjaan : APLIKASI BUKU ALAMAT
 
 23. Kemudian, pada file app.module.ts tambahkan modul MatDialog, MatFormField, dan MatInput
 
+![image](https://user-images.githubusercontent.com/62322069/79411456-12e14d80-7fcd-11ea-9714-ce44315d1f5f.png)
+
 24. Setelah itu, kembali ke cmd untuk menambahkan komponent baru dengan perintah "ng generate" component tambah-alamat dan akan menambahkan komponen baru yang secara otomatis, maka secara otomatis akan menambahkan kode baru pada app.module.ts
 
-25. Tambahkan komponen pada atribut entryComponents yang ada pada app.modue.ts
+25. Tambahkan komponen pada atribut entryComponents yang ada pada app.module.ts
 
 26. Setelah itu, buka file tambah-alamat.component.html dan membuat kode html
 
